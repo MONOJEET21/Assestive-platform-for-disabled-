@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Voice to Text – Deaf Support</title>
+
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>🎤 Voice to Text</h1>
+    <p>For Deaf & Hard-of-Hearing</p>
+  </header>
+
+  <main>
+    <select id="language">
+      <option value="en-IN">English (India)</option>
+      <option value="hi-IN">Hindi</option>
+      <option value="bn-IN">Bengali</option>
+      <option value="as-IN">Assamese</option>
+      <option value="ta-IN">Tamil</option>
+      <option value="te-IN">Telugu</option>
+      <option value="ml-IN">Malayalam</option>
+    </select>
+
+    <button id="startBtn">▶ Start Listening</button>
+    <button id="stopBtn">⏹ Stop</button>
+    <button id="clearBtn">🗑 Clear</button>
+
+    <div id="output">Spoken text will appear here…</div>
+    <div id="listeningBox" class="hidden">
+  <div class="mic-circle">
+    <span class="mic-icon">🎤</span>
+  </div>
+  <p class="listening-text">Listening… Speak now</p>
+</div>
+
+<div class="audio-wave">
+  <span></span><span></span><span></span><span></span><span></span>
+  <span></span><span></span><span></span><span></span><span></span>
+  <span></span><span></span><span></span><span></span><span></span>
+  <span></span><span></span><span></span><span></span><span></span>
+</div>
+
+
+
+
+  </main>
+
+  <footer>
+    <p>🔒 Audio is processed live. Nothing is saved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

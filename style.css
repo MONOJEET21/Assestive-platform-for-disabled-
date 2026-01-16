@@ -1,0 +1,124 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+  text-align: center;
+}
+
+header {
+  background: #222;
+  color: white;
+  padding: 20px;
+}
+
+main {
+  padding: 20px;
+}
+
+select, button {
+  width: 90%;
+  max-width: 400px;
+  padding: 15px;
+  margin: 10px auto;
+  font-size: 18px;
+  display: block;
+}
+
+button {
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+}
+
+#stopBtn {
+  background: #dc3545;
+}
+
+#output {
+  margin-top: 20px;
+  padding: 15px;
+  min-height: 120px;
+  font-size: 20px;
+  background: white;
+  border-radius: 8px;
+}
+
+footer {
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+/* Listening Animation */
+.hidden {
+  display: none;
+}
+
+#listeningBox {
+  margin-top: 20px;
+}
+
+.mic-circle {
+  width: 90px;
+  height: 90px;
+  margin: auto;
+  border-radius: 50%;
+  background: #0d6efd;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: pulse 1.5s infinite;
+}
+
+.mic-icon {
+  font-size: 40px;
+  color: white;
+}
+
+.listening-text {
+  margin-top: 10px;
+  font-size: 18px;
+  color: #0d6efd;
+  font-weight: bold;
+}
+
+/* Pulse effect */
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(13,110,253, 0.7);
+  }
+  70% {
+    box-shadow: 0 0 0 20px rgba(13,110,253, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(13,110,253, 0);
+  }
+}
+
+/* AUDIO REACTIVE BACKGROUND */
+.audio-wave {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  z-index: -1;
+  pointer-events: none;
+  opacity: 0.2;
+}
+
+.audio-wave span {
+  width: 8px;
+  height: 20px;
+  background: linear-gradient(180deg, #4facfe, #00f2fe);
+  border-radius: 20px;
+  transition: height 0.08s ease;
+}
+
+
+
+.impulse-bg.paused span {
+  animation-play-state: paused;
+}
+
